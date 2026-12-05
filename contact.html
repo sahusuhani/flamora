@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Flamora Candles</title>
+  <meta name="description" content="Contact Flamora on WhatsApp, Instagram or email. FAQs about orders and delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announce">Handmade in Lucknow &nbsp;&#9670;&nbsp; Order directly on WhatsApp</div>
+
+  <!-- HEADER (same on every page) -->
+  <header class="header" id="header">
+    <nav class="nav nav-left" id="nav">
+      <a href="collections.html">Collections</a>
+      <a href="about.html">Our Story</a>
+      <a href="bulk.html">Bulk Orders</a>
+    </nav>
+
+    <a href="index.html" class="brand" aria-label="Flamora home">
+      <!-- Replace the text with her logo when ready: <img src="images/logo.png" alt="Flamora"> -->
+      <span class="brand-text">Flamora</span>
+    </a>
+
+    <div class="nav nav-right">
+      <a href="contact.html" class="current">Contact</a>
+      <a href="https://wa.me/919415314780?text=Hi%20Flamora%2C%20I%27d%20like%20to%20order..." class="nav-cta" target="_blank" rel="noopener">Order</a>
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+  </header>
+
+  <main>
+
+    <section class="page-banner">
+      <h1>Get in <em class="script">touch</em></h1>
+      <p>Questions, custom designs or bulk orders? We would love to hear from you.</p>
+    </section>
+
+    <section class="section contact-section">
+      <div class="contact">
+        <div class="contact-info">
+          <h2>Let's light up <em class="script">your moment</em></h2>
+          <p>Message us on WhatsApp for the quickest reply.</p>
+          <ul class="contact-list">
+            <li><span>WhatsApp</span><a href="https://wa.me/919415314780" target="_blank" rel="noopener">+91 94153 14780</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/_flamora_/" target="_blank" rel="noopener">@_flamora_</a></li>
+            <li><span>Email</span><a href="mailto:Anujagupta412@gmail.com">Anujagupta412@gmail.com</a></li>
+            <li><span>Based in</span>Lucknow, Uttar Pradesh</li>
+          </ul>
+        </div>
+
+        <!-- Replace YOUR_FORM_ID with your Formspree form ID -->
+        <form class="form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="type">I am enquiring about</label>
+          <select id="type" name="enquiry">
+            <option>A regular order</option>
+            <option>A custom candle</option>
+            <option>A bulk or wedding order</option>
+            <option>Something else</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-dark">Send message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <h2>Good to <em class="script">know</em></h2>
+      <div class="faq">
+        <details>
+          <summary>How long does an order take?</summary>
+          <p>Regular orders take at least 8 to 9 days.</p>
+        </details>
+        <details>
+          <summary>How much time do bulk orders need?</summary>
+          <p>Bulk orders start at 40 pieces and take about 10 days. Please order early for weddings and festivals.</p>
+        </details>
+        <details>
+          <summary>Where do you deliver?</summary>
+          <p>We are based in Lucknow and can deliver to other cities. Charges depend on the location and weight of your order. Message us for a quote.</p>
+        </details>
+        <details>
+          <summary>How can I pay?</summary>
+          <p>We accept online payment.</p>
+        </details>
+        <details>
+          <summary>How do I place an order?</summary>
+          <p>Message us on WhatsApp or Instagram. Tap any "Order on WhatsApp" link on this site.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-tag">A Flame for Every Feeling.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">Our Story</a>
+        <a href="bulk.html">Bulk Orders</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/_flamora_/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-word" aria-hidden="true">FLAMORA</div>
+    <p class="copy">&copy; 2026 Flamora Candles. Website made as a student project with the owner's permission.</p>
+  </footer>
+
+  <  <!-- FLOATING CONTACT POP-UP -->
+  <div class="contact-pop" id="contactPop">
+    <a class="pop-item" href="https://wa.me/919415314780?text=Hi%20Flamora%2C%20I%27d%20like%20to%20order..." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <span class="pop-label">WhatsApp</span>
+      <span class="pop-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+      </span>
+    </a>
+
+    <a class="pop-item" href="https://www.instagram.com/_flamora_/" target="_blank" rel="noopener" aria-label="Open Instagram">
+      <span class="pop-label">Instagram</span>
+      <span class="pop-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>
+        </svg>
+      </span>
+    </a>
+
+    <button class="pop-toggle" id="popToggle" aria-label="Contact us" aria-expanded="false" aria-controls="contactPop">
+      <svg class="ic-chat" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5h16v11H9l-5 4z"/>
+      </svg>
+      <svg class="ic-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"/>
+      </svg>
+    </button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
