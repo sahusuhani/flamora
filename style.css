@@ -505,3 +505,16 @@ em { font-style: normal; }
   .hero h1 .line > span { transform: none; }
   .hero-sub, .hero .btn-row { opacity: 1; }
 }
+/* Lighter pulse for the contact button */
+.pop-toggle { animation: none; }
+.pop-toggle::after {
+  content: ""; position: absolute; inset: -1px; border-radius: 50%;
+  border: 1px solid var(--champagne); pointer-events: none;
+  animation: popRing 3s ease-out infinite;
+}
+@keyframes popRing {
+  0%   { transform: scale(1);   opacity: .7; }
+  70%  { transform: scale(1.5); opacity: 0; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+.contact-pop.open .pop-toggle::after { display: none; }
